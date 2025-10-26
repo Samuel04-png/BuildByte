@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="BuildPro Construction — Professional construction services in Zambia. Residential, commercial, renovations, project management, and more." />
+    <title>BuildPro Construction — Building Your Vision</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#1E40AF', // professional blue
+              accent: '#EA580C',  // safety orange
+              charcoal: '#1F2937',
+              surface: '#FFFFFF'
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto'],
+              heading: ['Poppins', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto']
+            },
+            boxShadow: {
+              card: '0 8px 24px rgba(0,0,0,0.08)'
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom minimal CSS overrides -->
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body class="font-sans text-gray-700 bg-white selection:bg-primary/10 selection:text-primary">
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 border-b border-gray-200/70 bg-white/80 backdrop-blur">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Primary">
+        <div class="flex h-16 items-center justify-between">
+          <!-- Logo -->
+          <a href="#home" class="flex items-center gap-2" aria-label="BuildPro Construction home">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white font-semibold">BP</span>
+            <span class="font-heading text-xl font-extrabold tracking-tight text-charcoal">BuildPro Construction</span>
+          </a>
+
+          <!-- Desktop Nav -->
+          <div class="hidden md:flex items-center gap-8">
+            <a href="#home" class="nav-link text-sm font-medium text-charcoal/80 hover:text-charcoal">Home</a>
+            <a href="#services" class="nav-link text-sm font-medium text-charcoal/80 hover:text-charcoal">Services</a>
+            <a href="#projects" class="nav-link text-sm font-medium text-charcoal/80 hover:text-charcoal">Projects</a>
+            <a href="#about" class="nav-link text-sm font-medium text-charcoal/80 hover:text-charcoal">About</a>
+            <a href="#contact" class="nav-link text-sm font-medium text-charcoal/80 hover:text-charcoal">Contact</a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2 text-white shadow hover:bg-accent/90 transition-colors text-sm font-semibold">
+              <i class="fa-solid fa-calculator"></i>
+              Get Free Estimate
+            </a>
+          </div>
+
+          <!-- Mobile Toggle -->
+          <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-charcoal hover:bg-gray-100" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200" role="dialog" aria-modal="true">
+          <div class="space-y-1 py-3">
+            <a href="#home" class="block rounded-lg px-3 py-2 text-base font-medium text-charcoal hover:bg-gray-50">Home</a>
+            <a href="#services" class="block rounded-lg px-3 py-2 text-base font-medium text-charcoal hover:bg-gray-50">Services</a>
+            <a href="#projects" class="block rounded-lg px-3 py-2 text-base font-medium text-charcoal hover:bg-gray-50">Projects</a>
+            <a href="#about" class="block rounded-lg px-3 py-2 text-base font-medium text-charcoal hover:bg-gray-50">About</a>
+            <a href="#contact" class="block rounded-lg px-3 py-2 text-base font-medium text-charcoal hover:bg-gray-50">Contact</a>
+            <a href="#contact" class="mx-3 mt-2 inline-flex w-[calc(100%-1.5rem)] items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2 text-white shadow hover:bg-accent/90 transition-colors text-sm font-semibold">
+              <i class="fa-solid fa-calculator"></i>
+              Get Free Estimate
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home" class="isolate">
+      <!-- Hero -->
+      <section class="relative min-h-[80vh] md:min-h-[90vh] flex items-center">
+        <div class="absolute inset-0 -z-10">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1920&auto=format&fit=crop" alt="Construction site at sunset" class="h-full w-full object-cover" loading="eager" />
+          <div class="absolute inset-0 bg-gradient-to-r from-charcoal/80 via-primary/70 to-primary/20"></div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+          <div class="max-w-3xl text-white">
+            <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+              Building Your Vision, One Project at a Time
+            </h1>
+            <p class="mt-5 text-lg sm:text-xl text-white/90">
+              Professional Construction Services in Zambia Since 2010
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-white font-semibold shadow hover:bg-accent/90">
+                <i class="fa-solid fa-briefcase"></i>
+                View Our Work
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 rounded-lg bg-white/10 px-6 py-3 text-white font-semibold ring-1 ring-white/30 hover:bg-white/20">
+                <i class="fa-solid fa-file-signature"></i>
+                Get Free Quote
+              </a>
+            </div>
+            <div class="mt-8 flex flex-wrap items-center gap-6 text-white/90">
+              <div class="inline-flex items-center gap-2">
+                <i class="fa-solid fa-shield-halved text-accent"></i>
+                <span>Licensed & Insured</span>
+              </div>
+              <div class="inline-flex items-center gap-2">
+                <i class="fa-solid fa-check text-accent"></i>
+                <span>50+ Projects Completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="py-20 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 flex items-end justify-between">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-wider text-accent">What We Do</p>
+              <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">Comprehensive Construction Services</h2>
+            </div>
+          </div>
+
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Card template repeated -->
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-house text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Residential Construction</h3>
+              <p class="mt-2 text-sm text-gray-600">Custom homes and housing developments built with precision and care.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-building text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Commercial Buildings</h3>
+              <p class="mt-2 text-sm text-gray-600">Office blocks, retail spaces, and industrial facilities delivered on time.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-hammer text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Renovations</h3>
+              <p class="mt-2 text-sm text-gray-600">Modernize and expand existing properties with minimal disruption.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-diagram-project text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Project Management</h3>
+              <p class="mt-2 text-sm text-gray-600">Full lifecycle oversight ensuring quality, safety, and budget control.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-ruler-combined text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Architectural Design</h3>
+              <p class="mt-2 text-sm text-gray-600">From concept to drawings, aligned to your goals and budget.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="group rounded-xl border border-gray-200/70 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lg reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-screwdriver-wrench text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Maintenance</h3>
+              <p class="mt-2 text-sm text-gray-600">Reliable scheduled and on-demand maintenance to protect your assets.</p>
+              <a href="#projects" class="mt-4 inline-flex items-center gap-2 text-primary hover:text-primary/80 font-semibold">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section id="projects" class="py-20 bg-gray-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-8 flex items-end justify-between">
+            <div>
+              <p class="text-sm font-semibold uppercase tracking-wider text-accent">Featured</p>
+              <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">Recent Projects</h2>
+            </div>
+          </div>
+
+          <div class="mb-8 flex flex-nowrap overflow-x-auto gap-3">
+            <button class="filter-btn rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal hover:bg-gray-100" data-filter="all">All</button>
+            <button class="filter-btn rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal hover:bg-gray-100" data-filter="residential">Residential</button>
+            <button class="filter-btn rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal hover:bg-gray-100" data-filter="commercial">Commercial</button>
+            <button class="filter-btn rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal hover:bg-gray-100" data-filter="renovation">Renovation</button>
+          </div>
+
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Project Card 1 -->
+            <article class="rounded-xl border border-gray-200/70 bg-white shadow-card overflow-hidden reveal" data-category="residential">
+              <div class="relative before-after">
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop" alt="Residential house before" class="h-48 sm:h-56 w-full object-cover before-img" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=1200&auto=format&fit=crop" alt="Residential house after" class="h-48 sm:h-56 w-full object-cover after-img absolute inset-0" loading="lazy" />
+                <input type="range" min="0" max="100" value="50" class="before-after-range absolute bottom-3 left-1/2 z-[1] -translate-x-1/2 w-[70%]" aria-label="Before after slider" />
+              </div>
+              <div class="p-5">
+                <h3 class="font-heading text-lg font-bold text-charcoal">Hillcrest Family Home</h3>
+                <p class="mt-1 text-sm text-gray-600">Complete build • Lusaka</p>
+                <div class="mt-4 flex items-center gap-3">
+                  <button class="open-project rounded-lg bg-primary px-3 py-2 text-white text-sm font-semibold hover:bg-primary/90"
+                          data-title="Hillcrest Family Home"
+                          data-client="Mwansa Family"
+                          data-timeline="8 months"
+                          data-budget="$350,000"
+                          data-results="Energy-efficient design, 4 bedrooms, premium finishes">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="rounded-xl border border-gray-200/70 bg-white shadow-card overflow-hidden reveal" data-category="commercial">
+              <div class="relative before-after">
+                <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" alt="Commercial site before" class="h-48 sm:h-56 w-full object-cover before-img" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1529421308418-bbf6a7ba8d3b?q=80&w=1200&auto=format&fit=crop" alt="Commercial site after" class="h-48 sm:h-56 w-full object-cover after-img absolute inset-0" loading="lazy" />
+                <input type="range" min="0" max="100" value="50" class="before-after-range absolute bottom-3 left-1/2 z-[1] -translate-x-1/2 w-[70%]" aria-label="Before after slider" />
+              </div>
+              <div class="p-5">
+                <h3 class="font-heading text-lg font-bold text-charcoal">East Park Office Block</h3>
+                <p class="mt-1 text-sm text-gray-600">Commercial • Lusaka</p>
+                <div class="mt-4 flex items-center gap-3">
+                  <button class="open-project rounded-lg bg-primary px-3 py-2 text-white text-sm font-semibold hover:bg-primary/90"
+                          data-title="East Park Office Block"
+                          data-client="ZedTech Holdings"
+                          data-timeline="10 months"
+                          data-budget="$1.2M"
+                          data-results="Grade A offices, efficient floorplates, safe site delivery">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="rounded-xl border border-gray-200/70 bg-white shadow-card overflow-hidden reveal" data-category="renovation">
+              <div class="relative before-after">
+                <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop" alt="Renovation before" class="h-48 sm:h-56 w-full object-cover before-img" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop" alt="Renovation after" class="h-48 sm:h-56 w-full object-cover after-img absolute inset-0" loading="lazy" />
+                <input type="range" min="0" max="100" value="50" class="before-after-range absolute bottom-3 left-1/2 z-[1] -translate-x-1/2 w-[70%]" aria-label="Before after slider" />
+              </div>
+              <div class="p-5">
+                <h3 class="font-heading text-lg font-bold text-charcoal">Longacres Home Upgrade</h3>
+                <p class="mt-1 text-sm text-gray-600">Renovation • Lusaka</p>
+                <div class="mt-4 flex items-center gap-3">
+                  <button class="open-project rounded-lg bg-primary px-3 py-2 text-white text-sm font-semibold hover:bg-primary/90"
+                          data-title="Longacres Home Upgrade"
+                          data-client="Chirwa Residence"
+                          data-timeline="3 months"
+                          data-budget="$65,000"
+                          data-results="Open-plan kitchen, new bathrooms, exterior refresh">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section id="about" class="py-20 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-wider text-accent">Why Choose Us</p>
+            <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">Trusted. Experienced. Committed to Excellence.</h2>
+            <p class="mt-3 text-gray-600">With over a decade of experience, we deliver quality craftsmanship, transparent communication, and on-time completion across Zambia.</p>
+          </div>
+
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-award text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Experience</h3>
+              <p class="mt-1 text-sm text-gray-600">15+ years in the industry with proven results.</p>
+            </div>
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-hard-hat text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Quality</h3>
+              <p class="mt-1 text-sm text-gray-600">Premium materials and workmanship on every project.</p>
+            </div>
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-clock text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Timeline</h3>
+              <p class="mt-1 text-sm text-gray-600">Rigorous planning to meet deadlines without compromise.</p>
+            </div>
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card reveal">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <i class="fa-solid fa-headset text-xl"></i>
+              </div>
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Support</h3>
+              <p class="mt-1 text-sm text-gray-600">Friendly, responsive team available when you need us.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-10 max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-wider text-accent">Testimonials</p>
+            <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">What Our Clients Say</h2>
+          </div>
+
+          <div class="relative">
+            <div class="overflow-hidden" aria-roledescription="carousel">
+              <ul id="testimonialTrack" class="flex transition-transform duration-500 ease-out">
+                <li class="min-w-full px-2">
+                  <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card">
+                    <div class="flex items-center gap-4">
+                      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&h=200&fit=crop" alt="Client portrait" class="h-12 w-12 rounded-full object-cover" loading="lazy" />
+                      <div>
+                        <p class="font-heading font-bold text-charcoal">Linda K.</p>
+                        <p class="text-sm text-gray-600">Residential Build</p>
+                      </div>
+                      <div class="ml-auto text-accent" aria-label="5 star rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="mt-4 text-gray-700">“BuildPro exceeded our expectations from planning to handover. The team was professional and meticulous.”</p>
+                  </div>
+                </li>
+                <li class="min-w-full px-2">
+                  <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card">
+                    <div class="flex items-center gap-4">
+                      <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=200&h=200&fit=crop" alt="Client portrait" class="h-12 w-12 rounded-full object-cover" loading="lazy" />
+                      <div>
+                        <p class="font-heading font-bold text-charcoal">Thabo M.</p>
+                        <p class="text-sm text-gray-600">Office Renovation</p>
+                      </div>
+                      <div class="ml-auto text-accent" aria-label="5 star rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="mt-4 text-gray-700">“Timely delivery and great communication. Our workspace looks fantastic and was completed with minimal downtime.”</p>
+                  </div>
+                </li>
+                <li class="min-w-full px-2">
+                  <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card">
+                    <div class="flex items-center gap-4">
+                      <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=200&h=200&fit=crop" alt="Client portrait" class="h-12 w-12 rounded-full object-cover" loading="lazy" />
+                      <div>
+                        <p class="font-heading font-bold text-charcoal">Joseph N.</p>
+                        <p class="text-sm text-gray-600">Commercial Build</p>
+                      </div>
+                      <div class="ml-auto text-accent" aria-label="5 star rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="mt-4 text-gray-700">“Quality workmanship and strict safety standards. BuildPro is our go-to contractor.”</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between">
+              <button id="testimonialPrev" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-300 bg-white text-charcoal hover:bg-gray-100" aria-label="Previous testimonial">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button id="testimonialNext" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gray-300 bg-white text-charcoal hover:bg-gray-100" aria-label="Next testimonial">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team (Optional) -->
+      <section id="team" class="py-20 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-10 max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-wider text-accent">Our Team</p>
+            <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">Leadership & Expertise</h2>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card text-center reveal">
+              <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=320&h=320&fit=crop" alt="Team member" class="mx-auto h-28 w-28 rounded-full object-cover" loading="lazy" />
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Peter Banda</h3>
+              <p class="text-sm text-gray-600">Managing Director</p>
+              <div class="mt-3 flex items-center justify-center gap-3 text-primary">
+                <a href="#" aria-label="LinkedIn" class="hover:text-primary/80"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card text-center reveal">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=320&h=320&fit=crop" alt="Team member" class="mx-auto h-28 w-28 rounded-full object-cover" loading="lazy" />
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">Grace Mwale</h3>
+              <p class="text-sm text-gray-600">Head of Projects</p>
+              <div class="mt-3 flex items-center justify-center gap-3 text-primary">
+                <a href="#" aria-label="LinkedIn" class="hover:text-primary/80"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card text-center reveal">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=320&h=320&fit=crop" alt="Team member" class="mx-auto h-28 w-28 rounded-full object-cover" loading="lazy" />
+              <h3 class="mt-4 font-heading text-xl font-bold text-charcoal">David Phiri</h3>
+              <p class="text-sm text-gray-600">Lead Architect</p>
+              <div class="mt-3 flex items-center justify-center gap-3 text-primary">
+                <a href="#" aria-label="LinkedIn" class="hover:text-primary/80"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="py-20 bg-gray-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-10 max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-wider text-accent">Contact</p>
+            <h2 class="mt-2 font-heading text-3xl sm:text-4xl font-extrabold text-charcoal">Get Your Free Estimate</h2>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-3">
+            <!-- Form -->
+            <div class="lg:col-span-2">
+              <form id="contactForm" novalidate class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card">
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="name" class="block text-sm font-medium text-charcoal">Name</label>
+                    <input id="name" name="name" type="text" required class="mt-2 w-full rounded-lg border-gray-300 focus:border-primary focus:ring-primary" placeholder="Your full name" />
+                  </div>
+                  <div>
+                    <label for="email" class="block text-sm font-medium text-charcoal">Email</label>
+                    <input id="email" name="email" type="email" required class="mt-2 w-full rounded-lg border-gray-300 focus:border-primary focus:ring-primary" placeholder="you@example.com" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-sm font-medium text-charcoal">Phone</label>
+                    <input id="phone" name="phone" type="tel" required class="mt-2 w-full rounded-lg border-gray-300 focus:border-primary focus:ring-primary" placeholder="e.g. +260 7x xxx xxxx" />
+                  </div>
+                  <div>
+                    <label for="projectType" class="block text-sm font-medium text-charcoal">Project Type</label>
+                    <select id="projectType" name="projectType" required class="mt-2 w-full rounded-lg border-gray-300 focus:border-primary focus:ring-primary">
+                      <option value="">Select one</option>
+                      <option>Residential</option>
+                      <option>Commercial</option>
+                      <option>Renovation</option>
+                      <option>Design</option>
+                      <option>Maintenance</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="mt-4">
+                  <label for="message" class="block text-sm font-medium text-charcoal">Message</label>
+                  <textarea id="message" name="message" rows="5" required class="mt-2 w-full rounded-lg border-gray-300 focus:border-primary focus:ring-primary" placeholder="Tell us about your project..."></textarea>
+                </div>
+                <div id="formAlert" class="mt-4 hidden rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-green-800">Thank you! We will contact you shortly.</div>
+                <div class="mt-6">
+                  <button type="submit" class="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-white font-semibold shadow hover:bg-primary/90">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Request
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Info -->
+            <div class="space-y-6">
+              <div class="rounded-xl border border-gray-200/70 bg-white p-6 shadow-card">
+                <h3 class="font-heading text-xl font-bold text-charcoal">Company Information</h3>
+                <ul class="mt-4 space-y-3 text-sm">
+                  <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-accent mt-1"></i> <span>Plot 123, Main Road, Lusaka, Zambia</span></li>
+                  <li class="flex items-start gap-3"><i class="fa-solid fa-phone text-accent mt-1"></i> <a href="tel:+260000000000" class="hover:underline">+260 00 000 0000</a></li>
+                  <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-accent mt-1"></i> <a href="mailto:info@buildpro.co.zm" class="hover:underline">info@buildpro.co.zm</a></li>
+                  <li class="flex items-start gap-3"><i class="fa-solid fa-clock text-accent mt-1"></i> <span>Mon–Fri: 8:00–17:00</span></li>
+                </ul>
+                <div class="mt-4 flex flex-wrap gap-3">
+                  <a href="tel:+260000000000" class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-semibold hover:bg-gray-100"><i class="fa-solid fa-phone"></i> Call</a>
+                  <a href="https://wa.me/260000000000" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-semibold hover:bg-gray-100"><i class="fa-brands fa-whatsapp text-green-600"></i> WhatsApp</a>
+                  <a href="mailto:info@buildpro.co.zm" class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-semibold hover:bg-gray-100"><i class="fa-solid fa-envelope"></i> Email</a>
+                </div>
+              </div>
+              <div class="rounded-xl border border-gray-200/70 bg-white p-3 shadow-card">
+                <div class="aspect-video w-full overflow-hidden rounded-lg">
+                  <iframe title="Zambia map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5105290.234000224!2d20.889513383148563!3d-13.442334233788401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1917a26ca505698b%3A0x47160c7a31b4f2d8!2sZambia!5e0!3m2!1sen!2szm!4v1700000000000" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white font-semibold">BP</span>
+              <span class="font-heading text-lg font-extrabold text-charcoal">BuildPro Construction</span>
+            </div>
+            <p class="mt-4 text-sm text-gray-600">Premium construction services across Zambia. We build with integrity and deliver with excellence.</p>
+            <div class="mt-4 flex items-center gap-4 text-primary">
+              <a href="#" aria-label="LinkedIn" class="hover:text-primary/80"><i class="fa-brands fa-linkedin text-xl"></i></a>
+              <a href="#" aria-label="Facebook" class="hover:text-primary/80"><i class="fa-brands fa-facebook text-xl"></i></a>
+              <a href="#" aria-label="Instagram" class="hover:text-primary/80"><i class="fa-brands fa-instagram text-xl"></i></a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-heading text-base font-bold text-charcoal">Quick Links</h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li><a href="#home" class="hover:underline">Home</a></li>
+              <li><a href="#services" class="hover:underline">Services</a></li>
+              <li><a href="#projects" class="hover:underline">Projects</a></li>
+              <li><a href="#about" class="hover:underline">About</a></li>
+              <li><a href="#contact" class="hover:underline">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-heading text-base font-bold text-charcoal">Service Areas</h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li>Lusaka</li>
+              <li>Kitwe</li>
+              <li>Ndola</li>
+              <li>Livingstone</li>
+              <li>Chingola</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-heading text-base font-bold text-charcoal">Contact</h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li>Plot 123, Main Road, Lusaka</li>
+              <li><a href="tel:+260000000000" class="hover:underline">+260 00 000 0000</a></li>
+              <li><a href="mailto:info@buildpro.co.zm" class="hover:underline">info@buildpro.co.zm</a></li>
+              <li>Mon–Fri: 8:00–17:00</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 border-t border-gray-200 pt-6 text-center text-sm text-gray-600">
+          <p>&copy; <span id="year"></span> BuildPro Construction. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="fixed inset-0 z-[60] hidden" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="absolute inset-0 bg-black/50" data-close-modal></div>
+      <div class="mx-auto flex min-h-full items-center justify-center p-4">
+        <div class="w-full max-w-xl rounded-xl bg-white shadow-xl ring-1 ring-black/5 focus:outline-none" role="document">
+          <div class="flex items-center justify-between border-b border-gray-200 px-5 py-3">
+            <h3 id="modalTitle" class="font-heading text-lg font-bold text-charcoal">Project Details</h3>
+            <button class="p-2 text-charcoal/70 hover:text-charcoal" aria-label="Close details" data-close-modal>
+              <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+          </div>
+          <div class="px-5 py-4 space-y-3">
+            <p><span class="font-semibold">Client:</span> <span id="modalClient">—</span></p>
+            <p><span class="font-semibold">Timeline:</span> <span id="modalTimeline">—</span></p>
+            <p><span class="font-semibold">Budget:</span> <span id="modalBudget">—</span></p>
+            <p><span class="font-semibold">Results:</span> <span id="modalResults">—</span></p>
+          </div>
+          <div class="flex justify-end gap-2 border-t border-gray-200 px-5 py-3">
+            <button class="inline-flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-semibold hover:bg-gray-100" data-close-modal>Close</button>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white hover:bg-primary/90"><i class="fa-solid fa-file-signature"></i> Get a Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script defer src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,20 @@
+/* Minimal custom CSS (prefer Tailwind utilities) */
+
+html:focus-within { scroll-behavior: smooth; }
+
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.reveal-visible { opacity: 1; transform: translateY(0); }
+
+/* Before/after slider visuals */
+.before-after { position: relative; }
+.before-after .after-img { clip-path: inset(0 50% 0 0); transition: clip-path .2s linear; }
+.before-after-range { -webkit-appearance: none; appearance: none; height: 4px; background: rgba(255,255,255,.7); border-radius: 9999px; touch-action: none; }
+.before-after-range::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; border-radius: 9999px; background: #EA580C; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.before-after-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 9999px; background: #EA580C; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+input[type="range"] { accent-color: #EA580C; }
+
+/* Utility tweaks */
+.shadow { box-shadow: 0 4px 16px rgba(0,0,0,0.08) !important; }
+
+
